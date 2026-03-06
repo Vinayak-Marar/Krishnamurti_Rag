@@ -1,0 +1,8 @@
+langchain_classic
+langchain_core
+langchain
+streamlit
+langchain_community
+langchain_text_splitters
+langchain_huggingface
+langchain_ollama
